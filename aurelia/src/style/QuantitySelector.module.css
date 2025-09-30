@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* pushes - to left & + to right */
+  padding: 8px 12px;
+  border: 1px solid #7a6e68;
+  background-color: #fff;
+  margin-bottom: 1rem;
+  min-width: 100px;
+  width: 140px;             /* fixed but neat width for balance */
+  max-width: 100%;
+}
+
+.btn {
+  background: none;
+  border: none;
+  font-size: 18px;          /* smaller than before */
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 4px;           /* narrower button space */
+  color: #333;
+  width: 24px;              /* decreases button width */
+  text-align: center;
+}
+
+.btn:hover {
+  color: #000;
+}
+
+.quantity {
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  flex: 1;                  /* keeps number centered */
+}

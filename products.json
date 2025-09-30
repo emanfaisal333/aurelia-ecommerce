@@ -1,0 +1,32 @@
+[
+  {
+    "productId": "P001",
+    "name": "Elegant Gold Necklace",
+    "category": "Necklace",
+    "material": "Gold",
+    "price": 25000,
+    "description": "A beautifully crafted 22K gold necklace perfect for weddings and special occasions.",
+    "quantity": 5,
+    "image": "n1.png"
+  },
+  {
+    "productId": "P002",
+    "name": "Silver Charm Bracelet",
+    "category": "Bracelet",
+    "material": "Silver",
+    "price": 5000,
+    "description": "Stylish silver bracelet with multiple charms, suitable for daily wear.",
+    "quantity": 10,
+    "image": "b1.png"
+  },
+  {
+    "productId": "P003",
+    "name": "Diamond Stud Earrings",
+    "category": "Earrings",
+    "material": "Gold with Diamonds",
+    "price": 15000,
+    "description": "Elegant pair of diamond stud earrings that bring timeless beauty to your look.",
+    "quantity": 8,
+    "image": "e1.png"
+  }
+]

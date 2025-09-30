@@ -1,0 +1,143 @@
+/* Overlay */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+/* Modal Content */
+.modalContent {
+  background: #fff;
+  width: 800px;
+  max-width: 95%;
+  max-height: 85vh; /* Limit modal height */
+  overflow-y: auto; /* Internal scroll */
+  border-radius: 10px;
+  padding: 20px 30px;
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Close Button */
+.closeButton {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #444;
+}
+
+.modalHeader {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.thankYou {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  color: #333;
+}
+
+.subText {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Layout */
+.modalBody {
+  display: flex;
+  gap: 30px;
+}
+
+.leftColumn, .rightColumn {
+  flex: 1;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.sectionTitle {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Cart Summary */
+.cartSummary {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  background: #fafafa;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #444;
+}
+
+.cartTotal {
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-align: right;
+  margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.continueBtn {
+  padding: 12px 25px;
+  background: #7a6e68;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-family: 'Times New Roman', Times, serif;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background 0.3s ease;
+  width: 95%;
+}
+
+.continueBtn:hover {
+  background: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .modalBody {
+    flex-direction: column;
+  }
+}
